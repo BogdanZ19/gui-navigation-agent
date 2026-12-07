@@ -270,6 +270,8 @@ tests/
 
 ## 15. Timeline (Nov 2026 – Jul 2027)
 
+The step-by-step task list is in [tasks.md](tasks.md). It spreads the November work (M0) over M1–M3; where it differs from this table, follow the task list.
+
 | Period | Work | Milestone |
 |---|---|---|
 | **Nov** | Hardware notes, model test, VM setup; schemas; task-spec format; simulated-user design; first 10 Notepad tasks | M0: specs and schemas frozen |
