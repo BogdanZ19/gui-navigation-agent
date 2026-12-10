@@ -9,7 +9,8 @@ authors = [
 requires-python = ">=3.14"
 dependencies = [
     "mss>=10.2.0",
-    "pywin32>=312"
+    "pywin32>=312",
+    "uiautomation>=2.0.29"
 ]
 
 [project.optional-dependencies]

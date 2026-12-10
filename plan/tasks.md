@@ -50,8 +50,9 @@ The program can see and control Notepad. No model yet.
   Done when each one can be saved to JSON and loaded back unchanged.
 - [ ] **1.2 Kill switch** (S): a global hotkey and mouse-to-corner stop the agent. Comes before any input code.
   Done when either one stops a running loop before its next action.
-- [ ] **1.3 Read UI elements** (M): choose a UI Automation library and list a window's elements in `accessibility.py`.
+- [x] **1.3 Read UI elements** (M): choose a UI Automation library and list a window's elements in `accessibility.py`.
   Done when Notepad's text area and menu buttons are listed, with positions that match the screenshot.
+  Chose `uiautomation` for readable code. It reads one property at a time: 0.13 s for Notepad, 0.4 s for File Explorer, about 3× slower than a cached read with `comtypes`.
 - [ ] **1.4 Observer** (S): combine window, screenshot and elements into one `Observation`.
   Done when `gui-agent observe` saves one to `.artifacts`.
 - [ ] **1.5 Allowed apps** (S): before every action, check that the window belongs to an allowed app.
